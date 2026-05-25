@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alex Chen - Vibe Resume</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <svg aria-hidden="true" class="icon-sprite" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-print" viewBox="0 0 24 24">
+        <path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+        <path d="M6 14h12v7H6zM8 6h8M18 12h.01"/>
+      </symbol>
+      <symbol id="icon-file" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+        <path d="M14 2v6h6M8 13h8M8 17h6"/>
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.11 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.89.66 2.78a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.3-1.22a2 2 0 0 1 2.11-.45c.89.31 1.82.53 2.78.66A2 2 0 0 1 22 16.92z"/>
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+        <path d="m22 6-10 7L2 6"/>
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.94-2.64c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.4 3.4 0 0 0 9 18.11V22"/>
+      </symbol>
+      <symbol id="icon-school" viewBox="0 0 24 24">
+        <path d="M22 10 12 5 2 10l10 5 10-5z"/>
+        <path d="M6 12.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 10v6"/>
+      </symbol>
+      <symbol id="icon-briefcase" viewBox="0 0 24 24">
+        <path d="M10 6V5a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2v1"/>
+        <path d="M3 8h18v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 13h18M9 13v2h6v-2"/>
+      </symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24">
+        <path d="m16 18 6-6-6-6M8 6l-6 6 6 6M14 4l-4 16"/>
+      </symbol>
+      <symbol id="icon-tool" viewBox="0 0 24 24">
+        <path d="M14.7 6.3a4 4 0 0 0 5 5L11 20l-5-5 8.7-8.7z"/>
+        <path d="m7 17-3 3"/>
+      </symbol>
+    </svg>
+
+    <div class="toolbar" aria-label="简历操作">
+      <button type="button" class="print-button" onclick="window.print()">
+        <svg class="icon"><use href="#icon-print"></use></svg>
+        打印 / 导出 PDF
+      </button>
+      <a class="source-link" href="https://github.com/LiuMengxuan04/MiniCode">
+        <svg class="icon"><use href="#icon-file"></use></svg>
+        MiniCode
+      </a>
+    </div>
+
+    <main class="page" aria-label="AI大模型应用开发工程师简历">
+      <header class="resume-header">
+        <div class="photo-frame">
+          <img class="profile-photo" src="./assets/avatar.png" alt="个人照片" />
+        </div>
+        <div class="profile-main">
+          <p class="eyebrow">AI大模型应用开发 / 多智能体系统 / 工具调用 / RAG</p>
+          <div class="name-row">
+            <h1>史泽宇</h1>
+            <p class="identity-line">AI大模型应用工程师 | 实习</p>
+          </div>
+          <div class="contact-line">
+            <a href="tel:13061262930"><svg class="icon"><use href="#icon-phone"></use></svg>13061262930</a>
+            <a href="mailto:869122919@qq.com"><svg class="icon"><use href="#icon-mail"></use></svg>869122919@qq.com</a>
+          </div>
+        </div>
+      </header>
+
+      <section class="section">
+        <h2><svg class="section-icon"><use href="#icon-school"></use></svg>教育背景</h2>
+
+        <div class="education-grid">
+          <div>马来西亚国立大学（QS世界排名126位）</div>
+          <div>计算机科学与技术</div>
+          <div>2022.10 - 2024.11</div>
+        </div>
+
+        <p class="info-line"><strong>GPA：</strong>3.7/4.0　<strong>排名：</strong>前 5%</p>
+        <p class="info-line"><strong>荣誉：</strong>Dean's List（多次获得），基于学期成绩评定，授予成绩排名前列学生</p>
+        <p class="info-line"><strong>语言：</strong>本科全英文授课，具备优秀的英语技术文档阅读和跨团队沟通能力</p>
+      </section>
+
+      <section class="section">
+        <h2><svg class="section-icon"><use href="#icon-briefcase"></use></svg>项目经历</h2>
+
+        <article class="experience">
+          <div class="entry-head">
+            <strong class="project-title">ITS智能客服与知识库平台</strong>
+            <strong>AI大模型应用开发</strong>
+          </div>
+          <h3>企业IT服务智能客服系统 | 核心开发</h3>
+          <p class="summary">
+            项目背景：为企业IT服务场景打造智能客服系统，整合技术维修知识库、服务站导航、地图路径规划等功能，支持多智能体协作与工具调用，实现从"故障诊断"到"服务引导"的全链路闭环。
+          </p>
+          <ul>
+            <li><strong>架构设计：</strong>负责项目整体架构设计，采用Hub-and-Spoke多智能体架构，设计表现层/应用层/核心智能体层/基础设施层四层解耦架构。</li>
+            <li><strong>智能调度：</strong>搭建调度智能体（Orchestrator），实现用户意图识别与任务分发，通过Handoff机制将技术问题路由至技术顾问Agent、服务问题路由至全能业务Agent。</li>
+            <li><strong>工具集成：</strong>集成MCP协议对接阿里百炼Web搜索、百度地图路径规划等外部工具，实现技术诊断与服务引导的工具调用能力。</li>
+            <li><strong>双引擎架构：</strong>多智能体中枢负责决策调度，知识库平台负责私域知识向量化与语义检索（RAG）。</li>
+            <li><strong>流式响应：</strong>开发SSE流式响应链路，实现全链路实时输出智能体思考过程，提升用户体验。</li>
+            <li><strong>项目成果：</strong>技术诊断响应时间从15分钟缩短至30秒，IT服务效率提升95%；服务站查询准确率达98%，用户满意度从72%提升至91%。</li>
+          </ul>
+        </article>
+
+        <article class="experience">
+          <div class="entry-head">
+            <strong class="project-title">基于DeepAgents的深度搜索多智能体系统</strong>
+            <strong>AI智能体研究与实践</strong>
+          </div>
+          <h3>多智能体协作架构研究 | 核心开发</h3>
+          <p class="summary">
+            项目背景：研究与实践多智能体协作架构，基于DeepAgents框架构建具备自主规划、工具调用、记忆能力的智能体系统，涵盖子智能体创建、层级委派、中断审批、长期记忆等核心功能。
+          </p>
+          <ul>
+            <li><strong>引擎搭建：</strong>负责项目整体方案设计，基于DeepAgents框架搭建智能对话引擎，集成LangGraph实现状态管理与图节点执行。</li>
+            <li><strong>智能体创建：</strong>设计子智能体创建机制，支持字典配置与层级委派（CEO→CTO→Coder），实现复杂任务的深度分解与专业化协作。</li>
+            <li><strong>安全机制：</strong>开发中断审批机制（Harness工程），对删除数据库、编辑文件等高危操作实现人工介入确认，保障系统可控性。</li>
+            <li><strong>记忆系统：</strong>构建多后端长期记忆系统：FilesystemBackend实现跨会话文件存储、StoreBackend实现PostgreSQL向量化持久化、CompositeBackend实现混合后端调度。</li>
+            <li><strong>异步执行：</strong>设计异步执行引擎，支持子智能体并行处理任务，提升系统吞吐量。</li>
+            <li><strong>项目成果：</strong>复杂任务分解准确率达89%，协作效率提升60%；中断审批机制拦截高危操作100%，系统安全事故零发生；长期记忆支持跨会话数据复用率达95%。</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section skills-section">
+        <h2><svg class="section-icon"><use href="#icon-tool"></use></svg>专业技能</h2>
+        <ul class="skills-list">
+          <li>熟练使用 LangChain 框架及 Conditional Edge、Command、Send、SubGraph、Checkpointer、Streaming 等核心机制。</li>
+          <li>熟练使用 LangGraph 框架开发，掌握 Conditional Edge、Command、Send、SubGraph、Checkpointer、Streaming 等核心机制，能够构建支持多 Agent 协作的 AI Agent 应用。</li>
+          <li>深入理解 LangGraph Agent 架构设计，能够基于 Command、Send、SubGraph 等机制实现多智能体业务流程拆分。</li>
+          <li>了解 RAG 应用场景设计，能够设计适配需求的 RAG 解决方案。</li>
+          <li>熟悉运用 Coze、Dify 平台开发智能体，涵盖提示词工程、RAG 知识库搭建、Workflow、多种工具的使用。</li>
+          <li>熟练掌握 Docker 容器化部署与 Git 版本控制。</li>
+          <li>熟悉 Python，熟练掌握 Python 基础语法、基本数据类型、文件读写。熟练使用迭代器、生成器、装饰器、多线程、多进程进行编程。</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
